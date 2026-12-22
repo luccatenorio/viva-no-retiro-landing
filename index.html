@@ -61,6 +61,23 @@
     </script>
     <!-- End Meta Pixel Code -->
 
+    <!-- Google tag (gtag.js) - Google Ads Viva no Retiro -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-16921638077"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'AW-16921638077');
+
+      document.addEventListener('click', function (e) {
+        var a = e.target.closest && e.target.closest('a[href*="wa.me"], a[href*="whatsapp.com"]');
+        if (a) {
+          gtag('event', 'conversion', {'send_to': 'AW-16921638077/MzrqCKfj19EdEL3p7oQ_'});
+        }
+      }, true);
+    </script>
+    <!-- Fim Google tag -->
+
   </head>
 
   <body>
